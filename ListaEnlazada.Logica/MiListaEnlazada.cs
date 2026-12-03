@@ -359,12 +359,12 @@ namespace ListaEnlazada.Logica
             if (EstaVacia || _tope == 1)
                 return;
 
-            Nodo? ordenada = null;
-            Nodo? actual = _inicio;
+            Nodo ordenada = null;
+            Nodo actual = _inicio;
 
             while (actual != null)
             {
-                Nodo? siguiente = actual.Siguiente;
+                Nodo siguiente = actual.Siguiente;
 
                 if (ordenada == null || actual.Dato < ordenada.Dato)
                 {
@@ -394,7 +394,7 @@ namespace ListaEnlazada.Logica
 
             while (_fin.Siguiente != null)
             {
-                _fin = _fin.Siguiente;
+                _fin = _fin.Siguiente;  
             }
         }
     }
